@@ -13,8 +13,8 @@
   },
   "dependencies": {
     "@libsql/client": "^0.14.0",
-    "@shopify/shopify-api": "^15.0.1",
-    "@shopify/shopify-app-express": "^8.0.0",
+    "@shopify/shopify-api": "^15.1.5",
+    "@shopify/shopify-app-express": "^8.0.9",
     "dotenv": "^16.4.5",
     "express": "^5.2.1"
   }
